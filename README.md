@@ -1,6 +1,8 @@
 # Analysis code: district markers of respiratory tuberculosis deaths in the Republic of Korea, 2011-2024
 
-Code-only repository (version 1.0.0). Archived version: https://doi.org/10.5281/zenodo.24744425
+Code-only repository (version 1.0.1). Archived version: https://doi.org/10.5281/zenodo.24768822
+
+Changes in 1.0.1: figure script layout only (quintile classes, north arrow and scale bar on maps; value labels and legend on the rate-ratio plot). Model code, inputs and fitted results are unchanged from version 1.0.0.
 
 This repository holds the code for an ecological spatio-temporal analysis of respiratory tuberculosis deaths (ICD-10 A15-A16) in 229 districts of the Republic of Korea, 2011-2024. It contains no data, results or manuscript files. All inputs are publicly released aggregate statistics.
 

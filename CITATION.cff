@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Analysis code: district markers of respiratory tuberculosis deaths in the Republic of Korea, 2011-2024"
-version: "1.0.0"
-date-released: "2026-12-02"
+version: "1.0.1"
+date-released: "2026-12-03"
 license: MIT
 authors:
   - family-names: Kim
@@ -10,4 +10,4 @@ authors:
     affiliation: "SNU College, Seoul National University"
     orcid: "https://orcid.org/0000-0002-1525-0091"
 repository-code: "https://github.com/Seongdae-Kim-Hongik/korea-tb-death-district-markers"
-doi: "10.5281/zenodo.24744425"
+doi: "10.5281/zenodo.24768822"
